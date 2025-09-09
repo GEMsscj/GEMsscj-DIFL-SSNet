@@ -1,0 +1,11 @@
+easydict~=1.13
+easydl~=2.2.0
+tqdm~=4.66.2
+tensorboardX
+torch~=1.13.0+cu116
+pandas~=2.0.3
+PyYAML~=6.0.1
+numpy~=1.23.5
+seaborn~=0.13.2
+scikit-learn~=1.3.2
+matplotlib~=3.7.5
